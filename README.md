@@ -8,7 +8,7 @@ A yacht charter website for three yachts in Constanța, Romania. It is a static 
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000.
+Then open http://localhost:8000. The JavaScript modules need a local server, so opening `index.html` directly from disk will leave the page incomplete.
 
 ## Tests
 
