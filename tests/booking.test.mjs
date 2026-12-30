@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as B from '../public/js/booking.js';
-import { yachts } from '../public/js/data.js';
+import * as B from '../js/booking.js';
+import { yachts } from '../js/data.js';
 
 const today = '2026-12-30';
 const base = { yachtId: 'briza', tripId: 'half', days: 2, date: '2027-06-10', time: '09:00', guests: 4, routeId: 'casino', extras: [], name: 'Ana Pop', email: 'ana@example.com', phone: '+40 721 234 567' };
