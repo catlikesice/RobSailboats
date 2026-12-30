@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rob Sailboats · Yacht charters in Constanța, Romania</title>
+  <meta name="description" content="Charter a sailing yacht, a catamaran or a motor yacht from Port Tomis in Constanța, Romania.">
+  <meta name="theme-color" content="#0a1628">
+  <meta property="og:title" content="Rob Sailboats">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#fleet">Skip to the fleet</a>
+  <header class="nav" id="nav">
+    <a class="brand" href="#top"><img src="favicon.svg" alt="" width="34" height="34"><span>Rob Sailboats</span></a>
+    <nav id="menu" aria-label="Main">
+      <a href="#fleet">Fleet</a>
+      <a href="#routes">Routes</a>
+      <a href="#compare">Compare</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="currency" role="group" aria-label="Currency">
+        <button type="button" data-currency="EUR" aria-pressed="true">€</button>
+        <button type="button" data-currency="RON" aria-pressed="false">lei</button>
+      </div>
+      <button type="button" class="btn ghost small" id="open-bookings">My bookings <span class="count" id="booking-count" hidden></span></button>
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-art" id="hero-art"></div>
+      <div class="hero-inner wrap">
+        <p class="eyebrow">Port Tomis · Constanța · 44°10′N 28°39′E</p>
+        <h1>The Black Sea,<br><em>all yours.</em></h1>
+        <p class="lede">Three private yachts with their own skippers, and a whole Romanian coastline to explore.</p>
+        <form class="search" id="search" novalidate>
+          <label>Date<input type="date" name="date" id="search-date"></label>
+          <label>Guests
+            <select name="guests" id="search-guests"></select>
+          </label>
+          <label>Trip<select name="trip" id="search-trip"></select></label>
+          <button class="btn primary" type="submit">Find my yacht</button>
+          <p class="error" id="search-error" role="alert"></p>
+        </form>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div>
+      <span>Constanța Casino</span><span>✦</span><span>Mamaia</span><span>✦</span><span>Cape Midia</span><span>✦</span><span>Eforie</span><span>✦</span><span>Tuzla</span><span>✦</span><span>Vama Veche</span><span>✦</span>
+      <span>Constanța Casino</span><span>✦</span><span>Mamaia</span><span>✦</span><span>Cape Midia</span><span>✦</span><span>Eforie</span><span>✦</span><span>Tuzla</span><span>✦</span><span>Vama Veche</span><span>✦</span>
+    </div></div>
+
+    <section class="section wrap" id="fleet">
+      <div class="head">
+        <div><p class="eyebrow">The fleet</p><h2>Three ways to <em>leave the shore</em></h2></div>
+        <p>Every price covers the whole yacht, a licensed skipper, fuel and drinking water.</p>
+      </div>
+      <div class="filter-bar" id="filter-bar" hidden><span id="filter-text"></span><button type="button" class="link" id="clear-filter">Clear search</button></div>
+      <div class="fleet" id="fleet-list"></div>
+    </section>
+
+    <section class="section dark" id="routes">
+      <div class="wrap routes">
+        <div>
+          <p class="eyebrow">Routes from Port Tomis</p>
+          <h2>Pick your <em>stretch of coast</em></h2>
+          <div class="route-list" id="route-list" role="group" aria-label="Routes"></div>
+          <div class="route-detail" id="route-detail" aria-live="polite"></div>
+        </div>
+        <div class="map" id="map"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="compare">
+      <div class="head"><div><p class="eyebrow">Side by side</p><h2>Which yacht <em>fits you?</em></h2></div></div>
+      <div class="table-wrap"><table id="compare-table"></table></div>
+    </section>
+
+    <section class="section wrap faq" id="faq">
+      <div><p class="eyebrow">Before you sail</p><h2>Good to <em>know</em></h2>
+        <p class="muted">Season runs 1 May – 15 October. Board at Port Tomis, a short walk from Ovidiu Square.</p>
+      </div>
+      <div id="faq-list"></div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>Your deck is <em>waiting.</em></h2>
+        <button class="btn primary big" type="button" data-book="">Book a yacht</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p><strong>Rob Sailboats</strong> · Port Tomis, Constanța, Romania</p>
+    <p class="demo-note">Demo site: yachts and prices are samples. Bookings are saved only in this browser and no payment is taken.</p>
+  </footer>
+
+  <dialog id="detail" class="modal wide" aria-labelledby="detail-title"></dialog>
+  <dialog id="booking" class="modal wide" aria-labelledby="booking-title"></dialog>
+  <dialog id="mine" class="modal" aria-labelledby="mine-title"></dialog>
+</body>
+</html>
