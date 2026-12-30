@@ -327,7 +327,7 @@ legend small { font-weight: 500; margin-left: 6px; }
   .hero { align-items: start; }
   .hero-inner { padding: 90px 0 340px; }
   .hero-art { top: auto; height: 480px; }
-  .hero-art svg { transform: translateX(22%); }
+  .hero-art svg { position: absolute; width: 860px; right: -80px; }
   .hero-art::after { background: linear-gradient(var(--navy) 20%, transparent 50%); }
   .close { margin-right: 8px; width: 34px; height: 34px; margin-top: 8px; top: 8px; margin-bottom: -42px; }
   .search { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
