@@ -14,7 +14,7 @@ const first = B.firstBookable(today);
 const last = B.lastBookable(today);
 
 const state = {
-  currency: storage?.getItem('robsailboats.currency') === 'RON' ? 'RON' : 'EUR',
+  currency: storage?.getItem('solaceandco.charters.currency') === 'RON' ? 'RON' : 'EUR',
   search: null,
   route: 'mamaia',
 };
@@ -409,7 +409,7 @@ function downloadICS(ref) {
 /* ---------- Global wiring ---------- */
 function setCurrency(c) {
   state.currency = c;
-  try { storage?.setItem('robsailboats.currency', c); } catch { /* ignore */ }
+  try { storage?.setItem('solaceandco.charters.currency', c); } catch { /* ignore */ }
   $$('[data-currency]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.currency === c));
   renderFleet();
   renderCompare();

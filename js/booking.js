@@ -156,8 +156,8 @@ export function toICS(b, stamp = new Date()) {
     when = [`DTSTART;TZID=Europe/Bucharest:${f(start)}`, `DTEND;TZID=Europe/Bucharest:${f(end)}`];
   }
   return [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Rob Sailboats//Booking//EN', 'BEGIN:VEVENT',
-    `UID:${b.ref}@robsailboats`,
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//SolaceandCo. Charters//Booking//EN', 'BEGIN:VEVENT',
+    `UID:${b.ref}@solaceandco.charters`,
     `DTSTAMP:${stamp.toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
     ...when,
     `SUMMARY:${yacht.name} charter (${b.ref})`,
@@ -168,7 +168,7 @@ export function toICS(b, stamp = new Date()) {
 }
 
 // Storage lives behind this small interface so it can be swapped for a server later.
-const KEY = 'robsailboats.bookings.v1';
+const KEY = 'solaceandco.charters.bookings.v1';
 export function createStore(storage) {
   let memory = [];
   const valid = (b) => b && typeof b.ref === 'string' && getYacht(b.yachtId) && getTrip(b.tripId) && getRoute(b.routeId) &&
