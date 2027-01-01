@@ -51,7 +51,7 @@ test('store survives missing or corrupt storage', () => {
   const s = B.createStore(null);
   s.add(base, today);
   assert.equal(s.list().length, 1);
-  const m = mem(); m.setItem('robsailboats.bookings.v1', '{bad');
+  const m = mem(); m.setItem('solaceandco.charters.bookings.v1', '{bad');
   assert.deepEqual(B.createStore(m).list(), []);
 });
 

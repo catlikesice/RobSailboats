@@ -1,4 +1,4 @@
-# RobSailboats
+# SolaceandCo. Charters
 
 A yacht charter website for three yachts in Constanța, Romania. It is a static site with no build step.
 
